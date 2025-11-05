@@ -32,3 +32,6 @@ It leverages **Machine Learning (ML)** and **Behavioral Analytics** to detect su
 ---
 
 ## 📂 Project Structure
+
+
+#AI #Chatbot #Compliance #RiskManagement #NLP #LLM #LangChain #FastAPI #Python #RAG #EnterpriseAI #Governance
